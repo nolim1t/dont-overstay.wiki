@@ -1,6 +1,6 @@
 ## March 21 2015 to March 21 2016
-### Resident
-Hong Kong
+### Winner
+Hong Kong 🇭🇰
 
 ### Raw Data
 | Country | Days Spent  |
